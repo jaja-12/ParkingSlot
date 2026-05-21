@@ -1,0 +1,165 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-slate-50 to-slate-100 text-slate-900;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply text-slate-900 font-semibold;
+  }
+}
+
+@layer components {
+  /* Primary Button */
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-primary hover:bg-primary-dark text-white font-semibold shadow-md hover:shadow-lg transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  /* Secondary Button */
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-4 py-2.5 rounded-lg border-2 border-slate-200 text-slate-700 hover:bg-slate-50 font-semibold transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  /* Danger Button */
+  .btn-danger {
+    @apply inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-error hover:bg-error-dark text-white font-semibold shadow-md hover:shadow-lg transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  /* Success Button */
+  .btn-success {
+    @apply inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-success hover:bg-accent-light text-white font-semibold shadow-md hover:shadow-lg transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  /* Input Field */
+  .input {
+    @apply w-full px-4 py-2.5 rounded-lg border-2 border-slate-200 text-slate-900 placeholder-slate-400 focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary focus:ring-opacity-10 transition-all duration-200 bg-white;
+  }
+
+  .input:disabled {
+    @apply bg-slate-50 text-slate-500 cursor-not-allowed;
+  }
+
+  /* Card Component */
+  .card {
+    @apply bg-white rounded-xl shadow-md hover:shadow-lg transition-shadow duration-200 border border-slate-200;
+  }
+
+  .card-elevated {
+    @apply bg-white rounded-xl shadow-lg border border-slate-100;
+  }
+
+  /* Badge Component */
+  .badge {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-semibold;
+  }
+
+  .badge-primary {
+    @apply badge bg-primary/10 text-primary;
+  }
+
+  .badge-success {
+    @apply badge bg-success/10 text-success;
+  }
+
+  .badge-error {
+    @apply badge bg-error/10 text-error;
+  }
+
+  .badge-warning {
+    @apply badge bg-warning/10 text-warning;
+  }
+
+  /* Alert Component */
+  .alert {
+    @apply rounded-lg border-l-4 p-4 flex items-start gap-3;
+  }
+
+  .alert-success {
+    @apply alert border-success bg-success/5 text-success;
+  }
+
+  .alert-error {
+    @apply alert border-error bg-error/5 text-error;
+  }
+
+  .alert-warning {
+    @apply alert border-warning bg-warning/5 text-warning;
+  }
+
+  .alert-info {
+    @apply alert border-primary bg-primary/5 text-primary;
+  }
+
+  /* Page Container */
+  .page-container {
+    @apply min-h-screen bg-gradient-to-br from-slate-50 to-slate-100;
+  }
+
+  .page-content {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8;
+  }
+
+  /* Section Header */
+  .section-header {
+    @apply text-3xl font-bold text-slate-900 mb-8 pb-4 border-b-2 border-primary/20;
+  }
+
+  .section-subheader {
+    @apply text-xl font-semibold text-slate-800 mb-6;
+  }
+
+  /* Status Badge Variants */
+  .status-available {
+    @apply inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-success/10 text-success font-semibold text-sm;
+  }
+
+  .status-occupied {
+    @apply inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-error/10 text-error font-semibold text-sm;
+  }
+
+  .status-maintenance {
+    @apply inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-warning/10 text-warning font-semibold text-sm;
+  }
+
+  /* Grid Components */
+  .grid-responsive {
+    @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6;
+  }
+
+  .grid-responsive-2 {
+    @apply grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6;
+  }
+
+  /* Form Group */
+  .form-group {
+    @apply space-y-2;
+  }
+
+  .form-label {
+    @apply block text-sm font-semibold text-slate-700;
+  }
+
+  .form-error {
+    @apply text-sm text-error font-medium;
+  }
+
+  /* Loading Spinner */
+  .spinner {
+    @apply inline-block animate-spin rounded-full border-4 border-slate-200 border-t-primary;
+  }
+
+  .spinner-sm {
+    @apply spinner h-4 w-4;
+  }
+
+  .spinner-md {
+    @apply spinner h-6 w-6;
+  }
+
+  .spinner-lg {
+    @apply spinner h-8 w-8;
+  }
+}
